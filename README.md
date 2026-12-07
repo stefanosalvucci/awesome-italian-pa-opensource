@@ -389,6 +389,7 @@ Tools for verifying that PA services and APIs comply with the national guideline
 - [italia/pdnd-client-assertion-generator](https://github.com/italia/pdnd-client-assertion-generator) — .NET client assertion generator for PDND API authentication. `C#`
 - [italia/daf-dataportal](https://github.com/italia/daf-dataportal) — Frontend for the PDND data portal (formerly DAF). `JavaScript`
 - [italia/daf-kylo](https://github.com/italia/daf-kylo) — Kylo integration with PDND for data ingestion pipelines. `Java`
+- [valeriolombardi/governed-ai-pa](https://github.com/valeriolombardi/governed-ai-pa) — Fail-closed AI execution guard, MCP middleware, and AgID ModI/PDND compliance engine (`Det. AgID 169/2026`, `L. 132/2025`, `CdS 8472/2019`). `Python`
 
 ### Developers Italia
 
